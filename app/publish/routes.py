@@ -94,6 +94,7 @@ def logs(id):
     """Route for Flask. Displays logging messages.
     """
     file = "./logs/app.log"
+    content = ""
     maxBackups = 5
     ids = [n for n in range(maxBackups)]
     if id > 0:
@@ -101,6 +102,4 @@ def logs(id):
     if os.path.isfile(file):
         with open(file) as f:
             content = f.read()
-        return render_template("publish/logs.html", content=content, ids=ids)
-    else:
-        abort(400)
+    return render_template("publish/logs.html", content=content, ids=ids)

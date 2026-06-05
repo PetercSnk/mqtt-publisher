@@ -1,0 +1,147 @@
+body {
+    background-color: #3F4F44;
+}
+
+.row {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.column-3 {
+    width: 33.33%;
+    padding: 1em;
+}
+
+.column-1 {
+    padding: 1em;
+    margin-left: 20%;
+    width: 60%;
+    text-align: center;
+}
+
+.column-full {
+    padding: 1em;
+    margin-left: 5%;
+    width: 90%;
+}
+
+h1, h2, h3, h5 {
+    text-align: center;
+    color: #DCD7C9;
+}
+
+.form-label, .form-check-label, p {
+    color: #F5ECD5;
+}
+
+.navbar {
+    background-color: #2C3930;
+}
+
+.nav-item {
+    color: #A27B5C !important;
+}
+
+.nav-item:hover {
+    color: #DCD7C9 !important;
+}
+
+.link-container {
+    display: flex;
+}
+
+.link {
+    color: #A27B5C;
+    text-decoration: none;
+    background-color: #2C3930;
+    padding: 0.5em;
+    margin-left: 0.2em;
+    margin-right: 0.2em;
+    margin-bottom: 0.2em;
+    text-align: center;
+}
+
+.topic {
+    width: 33.33%;
+}
+
+.logs {
+    width: 20%;
+    margin-bottom: 1rem;
+    justify-content: space-between;
+}
+
+.link:hover {
+    color: #DCD7C9;
+    background-color: #A27B5C;
+}
+
+.link:active {
+    box-shadow: 0px 0px 0px 3px #2C3930 inset;
+}
+
+.form-control, .form-select {
+    background-color: #2C3930;
+    border: none;
+    color: #DCD7C9;
+    border-radius: 0px;
+    padding: 0.5em;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #2C3930;
+    color: #DCD7C9;
+    box-shadow: 0px 0px 0px 3px #A27B5C inset;
+}
+
+.form-check-input {
+    background-color: #2C3930;
+    border: none;
+    color: #DCD7C9;
+    padding: 0.5em;
+}
+
+.form-check-input:focus {
+    box-shadow: none;
+}
+
+.form-check-input:checked {
+    color: #DCD7C9;
+    background-color: #A27B5C;
+}
+
+.btn {
+    color: #A27B5C;
+    background-color: #2C3930;
+    border: none;
+    border-radius: 0px;
+    padding: 0.5em;
+}
+
+.btn:hover {
+    color: #DCD7C9;
+    background-color: #A27B5C;
+}
+
+.btn:active {
+    color: #DCD7C9 !important;
+    background-color: #A27B5C !important;
+    box-shadow: 0px 0px 0px 3px #2C3930 inset;
+}
+
+input[type="number"] {
+    appearance: textfield;
+}
+
+pre {
+    background-color: #2C3930;
+    color: #DCD7C9;
+    padding: 1rem;
+    margin-left: 0.2em;
+    margin-right: 0.2em;
+    margin-bottom: 0.2em;
+}
+
+.btn-full {
+    width: 100%;
+}

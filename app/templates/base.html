@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        {% block head %}{% endblock %}
+        <!-- Bootstrap CSS -->
+        {{ bootstrap.load_css() }}
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        {% block styles %}{% endblock %}
+    </head>
+    <body>
+        {% from "bootstrap5/nav.html" import render_nav_item %}
+        <nav class="navbar navbar-expand">
+            <div class="container-fluid">
+                <div class="navbar-nav">
+                    {{ render_nav_item("publish.index", "Home") }}
+                    {{ render_nav_item("publish.logs", "Logs") }}
+                </div>
+            </div>
+        </nav>
+        <!-- Page content -->
+        {% block content %}{% endblock %}
+        <!-- JavaScript -->
+        {{ bootstrap.load_js() }}
+        {% block scripts %}{% endblock %}
+    </body>
+</html>

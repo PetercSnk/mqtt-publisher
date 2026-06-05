@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% from "bootstrap5/form.html" import render_form %}
+{% block content %}
+<div class="row">
+    <div class="column-3">
+        <h2>Create Topic</h2>
+        {{ render_form(form) }}
+    </div>
+    <div class="column-3">
+        <h2>Topics</h2>
+        {% for topic in topics %}
+            <h5>[{{ topic.name }}]</h5>
+            <div class="link-container">
+                <a class="link topic" href="{{ url_for('publish.manual', id=topic.id) }}">Manual</a>
+                <a class="link topic" href="{{ url_for('publish.automate', id=topic.id) }}">Automate</a>
+                <a class="link topic" href="{{ url_for('publish.delete', id=topic.id) }}">Delete</a>
+            </div>
+        {% endfor %}
+    </div>
+    <div class="column-3">
+        <h2>History</h2>
+        {% for record in history %}
+            <p>
+                Topic: {{ record.topic.name }}
+                <br>
+                Execution: {{ formatDate(record.execution) }}
+                <br>
+                Message: {{ record.message }}
+            </p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %} 

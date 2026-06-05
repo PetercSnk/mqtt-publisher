@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "bootstrap5/form.html" import render_form %}
+{% block content %}
+<div class="row">
+    <div class="column-1">
+        <h2>Automation Settings</h2>
+        <h2>[{{ topic.name }}]</h2>
+        {% if job %}
+            <h3>Scheduled: {{ formatDate(job.next_run_time) }}</h3>
+        {% else %}
+            <h3>No Active Jobs</h3>
+        {% endif %}
+        {{ render_form(form) }}
+    </div>
+</div>
+{% endblock %}
